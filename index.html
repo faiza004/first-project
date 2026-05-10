@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escape The Animal</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <div class="sky"></div>
+
+    <div class="score">
+      Score: <span id="score">0</span>
+    </div>
+
+    <div class="player" id="player">🧍</div>
+    <div class="animal">🐺</div>
+    <div class="obstacle" id="obstacle">🪨</div>
+
+    <div class="tree tree1">🌲</div>
+    <div class="tree tree2">🌳</div>
+    <div class="tree tree3">🌲</div>
+
+    <div class="ground"></div>
+
+    <div class="instructions">
+      Press SPACE or CLICK to Jump
+    </div>
+
+    <div class="game-over" id="gameOver">
+      <h1>Game Over</h1>
+      <p id="finalScore"></p>
+      <button onclick="restartGame()">Restart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
